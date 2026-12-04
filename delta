@@ -1,1 +1,30 @@
-
+def main():
+    # declaração de variáveis
+    a = float(input())
+    b = float(input())
+    c = float(input())
+    delta = float()
+    x1 = float()
+    x2 = float()
+    
+    if a==0:
+        print ("NAO EQ2SG")
+    else:
+        delta = ((b**2)-(4*a*c))
+        print ("DELTA = %.2f"% delta)
+    
+        if delta < 0:
+            print("SOLUCAO NAO REAL")
+        else:
+            x1 = (-b + (delta**0.5))/(2*a)
+            x2 = (-b - (delta**0.5))/(2*a)
+        
+            if x2>=x1:
+                print ("X1=%.2f"% x1)
+                print ("X2=%.2f"% x2)
+            else:
+                print ("X1 = %.2f"% x2)
+                print ("X2 = %.2f"% x1)
+        
+if __name__ == "__main__":
+    main()
